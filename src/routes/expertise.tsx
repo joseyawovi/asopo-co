@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { FileText } from "lucide-react";
-import partnershipHands from "@/assets/partnership-hands.jpg.asset.json";
+import partnershipHands from "@/assets/partnership-hands.jpg";
 import { useLanguage } from "@/lib/i18n";
 
 export const Route = createFileRoute("/expertise")({
@@ -65,7 +65,7 @@ function ExpertisePage() {
         <div className="grid items-center gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <img
-              src={partnershipHands.url}
+              src={partnershipHands}
               alt={t.expertise.servicesTitle}
               className="aspect-[4/5] w-full object-cover"
             />

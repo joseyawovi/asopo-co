@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Bundle site images as direct binary imports from `src/assets` so external deployments serve them without Lovable's asset proxy; retain legacy pointers for older deployments.

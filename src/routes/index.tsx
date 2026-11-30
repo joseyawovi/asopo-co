@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import advisorLaptop from "@/assets/advisor-laptop.jpg.asset.json";
-import familyPortrait from "@/assets/family-portrait.png.asset.json";
-import heroKente from "@/assets/hero-kente.png.asset.json";
+import advisorLaptop from "@/assets/advisor-laptop.jpg";
+import familyPortrait from "@/assets/family-portrait.png";
+import heroKente from "@/assets/hero-kente.webp";
 import { useLanguage } from "@/lib/i18n";
 
 export const Route = createFileRoute("/")({
@@ -34,7 +34,7 @@ function Index() {
       {/* Hero */}
       <section className="relative flex min-h-[78vh] items-center overflow-hidden bg-navy text-navy-foreground">
         <img
-          src={heroKente.url}
+          src={heroKente}
           alt=""
           aria-hidden="true"
           className="absolute inset-0 size-full object-cover object-center"
@@ -86,7 +86,7 @@ function Index() {
           </div>
           <div className="lg:col-span-6">
             <img
-              src={advisorLaptop.url}
+              src={advisorLaptop}
               alt={t.trust.title}
               className="aspect-[4/5] w-full object-cover"
             />
@@ -99,7 +99,7 @@ function Index() {
         <div className="grid items-center gap-12 lg:grid-cols-12">
           <div className="order-2 lg:order-1 lg:col-span-6">
             <img
-              src={familyPortrait.url}
+              src={familyPortrait}
               alt={t.crucial.title}
               className="aspect-square w-full object-cover"
             />

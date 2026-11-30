@@ -1,8 +1,8 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
-import logoDark from "@/assets/logo-dark.png.asset.json";
-import logoLight from "@/assets/logo-light.png.asset.json";
+import logoDark from "@/assets/logo-dark.png";
+import logoLight from "@/assets/logo-light.png";
 import { LANGUAGES, useLanguage } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
@@ -30,7 +30,7 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4 sm:px-8">
         <Link to="/" className="shrink-0" onClick={() => setMenuOpen(false)}>
           <img
-            src={isHome ? logoLight.url : logoDark.url}
+            src={isHome ? logoLight : logoDark}
             alt="Asopò & Co. — Bridging Worlds. Creating Value."
             className="h-10 w-auto sm:h-12"
           />

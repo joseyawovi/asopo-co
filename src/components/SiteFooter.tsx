@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import logoLight from "@/assets/logo-light.png.asset.json";
+import logoLight from "@/assets/logo-light.png";
 import { useLanguage } from "@/lib/i18n";
 
 export function SiteFooter() {
@@ -36,7 +36,7 @@ export function SiteFooter() {
 
         <Link to="/" className="shrink-0">
           <img
-            src={logoLight.url}
+            src={logoLight}
             alt="Asopò & Co."
             className="h-12 w-auto sm:h-14"
           />
