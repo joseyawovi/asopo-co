@@ -27,16 +27,16 @@ function ContactPage() {
   const { t } = useLanguage();
 
   return (
-    <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
-      <div className="grid gap-14 md:grid-cols-2">
+    <section className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16 lg:py-24">
+      <div className="grid gap-10 md:grid-cols-2 md:gap-14">
         {/* Left column: Contacts & Online */}
-        <div className="space-y-12">
+        <div className="space-y-10 sm:space-y-12">
           <div className="space-y-6">
             <h1 className="text-2xl font-extrabold tracking-tight text-navy uppercase sm:text-3xl">
               {t.contact.title}
             </h1>
 
-            <ul className="space-y-4 text-base text-foreground">
+            <ul className="space-y-4 text-sm text-foreground sm:text-base">
               <li className="flex items-start gap-4">
                 <MapPin className="mt-0.5 size-5 shrink-0 text-crimson" aria-hidden="true" />
                 <span>{t.contact.address}</span>
@@ -56,7 +56,7 @@ function ContactPage() {
                 <a
                   href={`mailto:${t.contact.email}`}
                   dir="ltr"
-                  className="underline underline-offset-4 transition-colors hover:text-crimson"
+                  className="break-all underline underline-offset-4 transition-colors hover:text-crimson"
                 >
                   {t.contact.email}
                 </a>
