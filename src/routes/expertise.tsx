@@ -33,8 +33,8 @@ function ExpertisePage() {
   return (
     <div>
       {/* Title */}
-      <section className="mx-auto max-w-6xl px-5 pt-10 pb-8 sm:px-8 sm:pt-16 sm:pb-10 lg:pt-20">
-        <h1 className="max-w-2xl text-2xl font-extrabold leading-tight tracking-[-0.015em] text-navy text-balance uppercase sm:text-4xl lg:text-[2.85rem]">
+      <section className="mx-auto max-w-6xl px-5 pt-14 pb-10 sm:px-8 sm:pt-20">
+        <h1 className="max-w-xl text-3xl font-extrabold leading-tight tracking-tight text-navy uppercase sm:text-5xl">
           {t.expertise.title}
         </h1>
       </section>
@@ -45,12 +45,12 @@ function ExpertisePage() {
           {t.expertise.columns.map((items, colIdx) => (
             <div
               key={colIdx}
-              className={`${COLUMN_TONES[colIdx] ?? "bg-crimson"} flex flex-col justify-center gap-5 px-6 py-8 text-crimson-foreground sm:gap-7 sm:px-8 sm:py-12 lg:px-10 lg:py-16`}
+              className={`${COLUMN_TONES[colIdx] ?? "bg-crimson"} flex flex-col justify-center gap-8 px-8 py-12 text-crimson-foreground sm:px-10 sm:py-16`}
             >
               {items.map((label) => (
                 <h2
                   key={label}
-                  className="text-base font-extrabold leading-snug tracking-wide uppercase sm:text-lg lg:text-xl"
+                  className="text-lg font-extrabold leading-snug tracking-wide uppercase sm:text-xl"
                 >
                   {label}
                 </h2>
@@ -61,27 +61,27 @@ function ExpertisePage() {
       </section>
 
       {/* Services */}
-      <section className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-20 lg:py-24">
-        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+      <section className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-24">
+        <div className="grid items-center gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <img
               src={partnershipHands.url}
               alt={t.expertise.servicesTitle}
-              className="aspect-[4/3] w-full object-cover lg:aspect-[4/5]"
+              className="aspect-[4/5] w-full object-cover"
             />
           </div>
-          <div className="space-y-7 lg:col-span-7 lg:ps-6">
+          <div className="space-y-8 lg:col-span-7 lg:ps-6">
             <div className="space-y-3">
-              <h2 className="text-2xl font-extrabold tracking-[-0.01em] text-navy text-balance uppercase sm:text-3xl lg:text-4xl">
+              <h2 className="text-3xl font-extrabold tracking-tight text-navy uppercase sm:text-4xl">
                 {t.expertise.servicesTitle}
               </h2>
-              <p className="text-sm text-muted-foreground sm:text-base">{t.expertise.servicesSubtitle}</p>
+              <p className="text-base text-muted-foreground">{t.expertise.servicesSubtitle}</p>
             </div>
 
-            <ul className="space-y-4 sm:space-y-5">
+            <ul className="space-y-5">
               {t.expertise.services.map((service) => (
                 <li key={service} className="flex items-center gap-4">
-                  <span className="flex size-10 shrink-0 items-center justify-center rounded-sm border-2 border-crimson text-crimson sm:size-11">
+                  <span className="flex size-11 shrink-0 items-center justify-center rounded-sm border-2 border-crimson text-crimson">
                     <FileText className="size-5" aria-hidden="true" />
                   </span>
                   <span className="font-display text-sm font-bold tracking-wide text-navy uppercase sm:text-base">
@@ -95,22 +95,22 @@ function ExpertisePage() {
       </section>
 
       {/* Approach & Pillars */}
-      <section className="bg-secondary py-14 sm:py-20 lg:py-24">
+      <section className="bg-secondary py-20 sm:py-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div className="max-w-2xl space-y-3">
-            <h2 className="text-2xl font-extrabold tracking-[-0.01em] text-navy text-balance sm:text-3xl lg:text-4xl">
+            <h2 className="text-3xl font-extrabold tracking-tight text-navy sm:text-4xl">
               {t.expertise.approachTitle}
             </h2>
-            <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <p className="text-base leading-relaxed text-muted-foreground">
               {t.expertise.approachIntro}
             </p>
           </div>
 
-          <div className="mt-10 grid gap-5 sm:mt-12 sm:gap-6 md:grid-cols-3">
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
             {t.expertise.pillars.map((pillar) => (
               <div
                 key={pillar.number}
-                className="flex flex-col gap-3 border border-border bg-background p-6 sm:p-7"
+                className="flex flex-col gap-3 border border-border bg-background p-7"
               >
                 <span className="font-display text-xs font-extrabold tracking-[0.2em] text-crimson">
                   {pillar.number}

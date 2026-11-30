@@ -32,7 +32,7 @@ function Index() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative flex min-h-[72vh] items-center overflow-hidden bg-navy text-navy-foreground sm:min-h-[78vh]">
+      <section className="relative flex min-h-[78vh] items-center overflow-hidden bg-navy text-navy-foreground">
         <img
           src={heroKente.url}
           alt=""
@@ -43,18 +43,18 @@ function Index() {
           aria-hidden="true"
           className="absolute inset-0 bg-navy/75"
         />
-        <div className="relative mx-auto w-full max-w-6xl px-5 pt-24 pb-16 sm:px-8 sm:pt-32 sm:pb-24">
-          <div className="max-w-3xl space-y-5 sm:space-y-6">
-            <h1 className="text-[1.85rem] font-extrabold leading-[1.12] tracking-[-0.015em] text-balance sm:text-[2.5rem] lg:text-[2.95rem]">
+        <div className="relative mx-auto w-full max-w-6xl px-5 pt-28 pb-20 sm:px-8 sm:pt-32 sm:pb-24">
+          <div className="max-w-2xl space-y-6">
+            <h1 className="text-4xl font-extrabold leading-[1.12] tracking-tight sm:text-5xl lg:text-6xl">
               {t.hero.headline}
             </h1>
-            <p className="max-w-xl text-sm font-light leading-relaxed text-navy-foreground/90 sm:text-base lg:text-lg">
+            <p className="max-w-xl text-base leading-relaxed text-navy-foreground/90 sm:text-lg">
               {t.hero.subtitle}
             </p>
             <div className="pt-2">
               <Link
                 to="/expertise"
-                className="inline-flex items-center justify-center bg-crimson px-7 py-3.5 text-xs font-semibold tracking-[0.14em] text-crimson-foreground uppercase transition-opacity hover:opacity-90"
+                className="inline-flex items-center justify-center bg-crimson px-7 py-3.5 text-xs font-bold tracking-[0.14em] text-crimson-foreground uppercase transition-opacity hover:opacity-90"
               >
                 {t.hero.cta}
               </Link>
@@ -64,21 +64,21 @@ function Index() {
       </section>
 
       {/* Trust since 2018 */}
-      <section className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-20 lg:py-24">
-        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+      <section className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-24">
+        <div className="grid items-center gap-12 lg:grid-cols-12">
           <div className="space-y-5 lg:col-span-6">
-            <h2 className="text-2xl font-extrabold leading-tight tracking-[-0.01em] text-navy text-balance sm:text-3xl lg:text-4xl">
+            <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-navy sm:text-4xl">
               {t.trust.title}
             </h2>
-            <div className="space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <div className="space-y-4 text-base leading-relaxed text-muted-foreground">
               {t.trust.paragraphs.map((paragraph, index) => (
                 <p key={index}>{paragraph}</p>
               ))}
             </div>
-            <div className="pt-2">
+            <div className="pt-3">
               <Link
                 to="/expertise"
-                className="inline-flex items-center justify-center bg-crimson px-7 py-3.5 text-xs font-semibold tracking-[0.14em] text-crimson-foreground uppercase transition-opacity hover:opacity-90"
+                className="inline-flex items-center justify-center bg-crimson px-7 py-3.5 text-xs font-bold tracking-[0.14em] text-crimson-foreground uppercase transition-opacity hover:opacity-90"
               >
                 {t.trust.cta}
               </Link>
@@ -88,31 +88,31 @@ function Index() {
             <img
               src={advisorLaptop.url}
               alt={t.trust.title}
-              className="aspect-[4/3] w-full object-cover sm:aspect-[4/5]"
+              className="aspect-[4/5] w-full object-cover"
             />
           </div>
         </div>
       </section>
 
       {/* By your side */}
-      <section className="mx-auto max-w-6xl px-5 pt-2 pb-16 sm:px-8 sm:pt-4 sm:pb-24">
-        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+      <section className="mx-auto max-w-6xl px-5 pt-4 pb-24 sm:px-8">
+        <div className="grid items-center gap-12 lg:grid-cols-12">
           <div className="order-2 lg:order-1 lg:col-span-6">
             <img
               src={familyPortrait.url}
               alt={t.crucial.title}
-              className="aspect-[4/3] w-full object-cover sm:aspect-square"
+              className="aspect-square w-full object-cover"
             />
           </div>
           <div className="order-1 space-y-5 lg:order-2 lg:col-span-6 lg:ps-6">
-            <h2 className="text-2xl font-extrabold leading-tight tracking-[-0.01em] text-navy text-balance sm:text-3xl lg:text-4xl">
+            <h2 className="text-3xl font-extrabold leading-tight tracking-tight text-navy sm:text-4xl">
               {t.crucial.title}
             </h2>
-            <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">{t.crucial.body}</p>
-            <div className="pt-2">
+            <p className="text-base leading-relaxed text-muted-foreground">{t.crucial.body}</p>
+            <div className="pt-3">
               <Link
                 to="/contact"
-                className="inline-flex items-center justify-center bg-crimson px-7 py-3.5 text-xs font-semibold tracking-[0.14em] text-crimson-foreground uppercase transition-opacity hover:opacity-90"
+                className="inline-flex items-center justify-center bg-crimson px-7 py-3.5 text-xs font-bold tracking-[0.14em] text-crimson-foreground uppercase transition-opacity hover:opacity-90"
               >
                 {t.crucial.cta}
               </Link>
@@ -122,20 +122,20 @@ function Index() {
       </section>
 
       {/* Client Testimonials */}
-      <section className="bg-navy py-16 text-navy-foreground sm:py-20 lg:py-24">
+      <section className="bg-navy py-20 text-navy-foreground sm:py-24">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <div className="text-center">
-            <h2 className="text-2xl font-extrabold tracking-[-0.01em] uppercase sm:text-3xl lg:text-4xl">
+            <h2 className="text-3xl font-extrabold tracking-tight uppercase sm:text-4xl">
               {t.testimonials.title}
             </h2>
-            <p className="mt-3 text-sm font-light text-navy-foreground/80 sm:text-base">{t.testimonials.subtitle}</p>
+            <p className="mt-3 text-base text-navy-foreground/80">{t.testimonials.subtitle}</p>
           </div>
 
-          <div className="mt-10 grid gap-5 sm:mt-12 sm:gap-6 md:grid-cols-3">
+          <div className="mt-12 grid gap-6 md:grid-cols-3">
             {t.testimonials.items.map((item) => (
               <blockquote
                 key={item.author}
-                className="flex flex-col justify-between border border-crimson p-6 sm:p-7"
+                className="flex flex-col justify-between border border-crimson p-7"
               >
                 <p className="text-sm leading-relaxed text-navy-foreground/90">{item.quote}</p>
                 <footer className="mt-6 text-sm font-bold italic text-navy-foreground">

@@ -30,8 +30,8 @@
  */
 
 @theme inline {
-  --font-display: "Barlow", "Noto Sans SC", "Noto Sans Arabic", sans-serif;
-  --font-sans: "Montserrat", "Noto Sans SC", "Noto Sans Arabic", sans-serif;
+  --font-display: "Montserrat", "Noto Sans SC", "Noto Sans Arabic", sans-serif;
+  --font-sans: "Source Sans 3", "Noto Sans SC", "Noto Sans Arabic", sans-serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
