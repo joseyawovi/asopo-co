@@ -27,12 +27,12 @@ export function SiteHeader() {
           : "sticky top-0 border-b border-border bg-background/95 text-foreground backdrop-blur",
       )}
     >
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4 sm:px-8">
-        <Link to="/" className="shrink-0" onClick={() => setMenuOpen(false)}>
+      <div className="mx-auto grid max-w-6xl grid-cols-[minmax(0,1fr)_auto] items-center gap-2 px-4 py-3.5 sm:px-8 sm:py-4 md:flex md:justify-between md:gap-4">
+        <Link to="/" className="min-w-0 shrink-0" onClick={() => setMenuOpen(false)}>
           <img
             src={isHome ? logoLight : logoDark}
             alt="Asopò & Co. — Bridging Worlds. Creating Value."
-            className="h-10 w-auto sm:h-12"
+            className="h-8 w-auto max-w-full object-contain sm:h-11"
           />
         </Link>
 
@@ -53,10 +53,10 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-3">
           <div
             className={cn(
-              "flex items-center gap-1 rounded-sm p-0.5 text-xs font-semibold tracking-wider",
+              "flex items-center gap-0.5 rounded-sm p-0.5 text-[11px] font-semibold tracking-wide sm:gap-1 sm:text-xs sm:tracking-wider",
               isHome ? "bg-navy/50 backdrop-blur-sm" : "bg-muted",
             )}
             role="group"
@@ -72,7 +72,7 @@ export function SiteHeader() {
                   aria-pressed={active}
                   title={item.native}
                   className={cn(
-                    "cursor-pointer rounded-sm px-2 py-1 transition-colors",
+                    "shrink-0 cursor-pointer whitespace-nowrap rounded-sm px-1.5 py-1 transition-colors sm:px-2",
                     active
                       ? "bg-crimson text-crimson-foreground"
                       : isHome
@@ -90,7 +90,7 @@ export function SiteHeader() {
             type="button"
             onClick={() => setMenuOpen((v) => !v)}
             className={cn(
-              "inline-flex items-center justify-center rounded-sm p-2 md:hidden",
+              "inline-flex shrink-0 items-center justify-center rounded-sm p-1.5 md:hidden",
               isHome ? "text-navy-foreground" : "text-foreground",
             )}
             aria-label="Menu"
