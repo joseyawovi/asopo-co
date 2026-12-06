@@ -36,13 +36,13 @@ export function SiteHeader() {
           />
         </Link>
 
-        <nav className="hidden items-center gap-7 md:flex" aria-label="Navigation principale">
+        <nav className="hidden items-center gap-7 font-nav md:flex" aria-label="Navigation principale">
           {navLinks.map((item) => (
             <Link
               key={item.to}
               to={item.to}
               className={cn(
-                "text-sm font-semibold tracking-wide transition-colors",
+                "text-sm font-medium tracking-wide transition-colors",
                 isHome
                   ? "text-navy-foreground/90 hover:text-navy-foreground [&.active]:text-navy-foreground [&.active]:underline [&.active]:underline-offset-8"
                   : "text-foreground/80 hover:text-crimson [&.active]:text-crimson",
@@ -103,13 +103,13 @@ export function SiteHeader() {
 
       {menuOpen && (
         <div className="border-t border-border bg-background px-5 py-4 text-foreground shadow-md md:hidden">
-          <nav className="flex flex-col gap-3">
+          <nav className="flex flex-col gap-3 font-nav">
             {navLinks.map((item) => (
               <Link
                 key={item.to}
                 to={item.to}
                 onClick={() => setMenuOpen(false)}
-                className="py-1.5 text-sm font-semibold text-foreground/85 hover:text-crimson [&.active]:text-crimson"
+                className="py-1.5 text-sm font-medium text-foreground/85 hover:text-crimson [&.active]:text-crimson"
               >
                 {item.label}
               </Link>

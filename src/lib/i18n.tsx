@@ -40,7 +40,7 @@ export interface SiteCopy {
     columns: string[][];
     servicesTitle: string;
     servicesSubtitle: string;
-    services: string[];
+    services: { title: string; description: string }[];
     approachTitle: string;
     approachIntro: string;
     pillars: { number: string; title: string; description: string }[];
@@ -51,6 +51,22 @@ export interface SiteCopy {
   };
   contact: {
     title: string;
+    booking: {
+      title: string;
+      subtitle: string;
+      discovery: {
+        badge: string;
+        title: string;
+        description: string;
+        cta: string;
+      };
+      advisory: {
+        badge: string;
+        title: string;
+        description: string;
+        cta: string;
+      };
+    };
     addressLabel: string;
     address: string;
     phoneLabel: string;
@@ -68,7 +84,8 @@ export interface SiteCopy {
     inclusivity: string;
   };
   footer: {
-    tagline: string;
+    taglineLine1: string;
+    taglineLine2: string;
     rights: string;
   };
 }
@@ -124,19 +141,39 @@ export const COPY: Record<Language, SiteCopy> = {
     expertise: {
       title: "NOS DOMAINES D’EXPERTISE",
       columns: [
-        ["BUSINESS & DÉVELOPPEMENT", "AGRICULTURE & AGRO-INDUSTRIE"],
-        ["TALENTS & INDUSTRIES CRÉATIVES", "PARTENARIATS & INTERMÉDIATION"],
-        ["ÉNERGIE & DIGITAL", "IMMOBILIER & PATRIMOINE", "INSTITUTIONNEL"],
+        ["AGRICULTURE & AGRO-INDUSTRIE", "BUSINESS DEVELOPPEMENT"],
+        ["ENERGY & ENVIRONNEMENT", "FINANCEMENT"],
+        ["PARTENARIATS & INSTITUTIONNEL", "TRANSFORMATION DIGITALE"],
       ],
       servicesTitle: "NOS SERVICES",
       servicesSubtitle:
         "Des solutions professionnelles pour accompagner votre activité et créer de la valeur",
       services: [
-        "CONSEIL STRATÉGIQUE",
-        "MISE EN RELATION QUALIFIÉE",
-        "STRUCTURATION & FINANCEMENT DE PME",
-        "RECHERCHE D’OPPORTUNITÉS",
-        "COMMUNICATION & POSITIONNEMENT",
+        {
+          title: "CONSEIL STRATÉGIQUE",
+          description:
+            "Accompagnement des entreprises et porteurs de projets dans leurs réflexions stratégiques, leurs décisions de développement et leur déploiement.",
+        },
+        {
+          title: "INTERMÉDIATION & MISE EN RELATION QUALIFIÉE",
+          description:
+            "Identification, rapprochement et facilitation de relations d’affaires entre entreprises, investisseurs, institutions et partenaires stratégiques.",
+        },
+        {
+          title: "STRUCTURATION & SOLUTIONS DE FINANCEMENT",
+          description:
+            "Accompagnement des PME et porteurs de projets dans la qualification de leurs besoins, la structuration de leurs dossiers et la recherche de solutions de financement adaptées.",
+        },
+        {
+          title: "SOURCING & DÉVELOPPEMENT D’OPPORTUNITÉS",
+          description:
+            "Identification, analyse et qualification d’opportunités commerciales, industrielles, institutionnelles et d’investissement en Afrique.",
+        },
+        {
+          title: "COMMUNICATION & POSITIONNEMENT",
+          description:
+            "Conseil en image, communication stratégique et positionnement institutionnel et commercial des organisations.",
+        },
       ],
       approachTitle: "Comprendre. Connecter. Construire.",
       approachIntro:
@@ -185,6 +222,25 @@ export const COPY: Record<Language, SiteCopy> = {
     },
     contact: {
       title: "CONTACTS",
+      booking: {
+        title: "RÉSERVER UN APPEL",
+        subtitle:
+          "Choisissez le format adapté à votre besoin pour échanger directement avec notre Managing Partner.",
+        discovery: {
+          badge: "10 min · Échange découverte",
+          title: "Prise de contact & perspectives",
+          description:
+            "Un premier échange rapide pour obtenir des informations, présenter votre besoin et entrevoir les perspectives de collaboration.",
+          cta: "Réserver un échange (10 min)",
+        },
+        advisory: {
+          badge: "30 min · Conseil ponctuel (Payant)",
+          title: "Session de conseil stratégique",
+          description:
+            "Un appel dédié pour du conseil ponctuel : projet en recherche de financement, entreprise qui se structure pour son lancement, conquête d’un nouveau marché ou développement.",
+          cta: "Réserver une session (30 min)",
+        },
+      },
       addressLabel: "Adresse",
       address: "06 BP 228 Abidjan 06",
       phoneLabel: "Téléphone",
@@ -203,7 +259,8 @@ export const COPY: Record<Language, SiteCopy> = {
         "Nous sommes un milieu de travail inclusif. Veuillez nous envoyer un e-mail pour nous faire part de tout aménagement dont vous pourriez avoir besoin.",
     },
     footer: {
-      tagline: "The Business Connection Company. Comprendre. Connecter. Construire.",
+      taglineLine1: "The Business Connection Company.",
+      taglineLine2: "Comprendre. Connecter. Construire.",
       rights: "Tous droits réservés.",
     },
   },
@@ -257,19 +314,39 @@ export const COPY: Record<Language, SiteCopy> = {
     expertise: {
       title: "OUR AREAS OF EXPERTISE",
       columns: [
-        ["BUSINESS AND DEVELOPMENT", "AGRICULTURE & AGRIBUSINESS"],
-        ["TALENT AND CREATIVE INDUSTRIES", "PARTNERSHIPS & INTERMEDIATION"],
-        ["ENERGY & DIGITAL", "REAL ESTATE & HERITAGE", "INSTITUTIONAL"],
+        ["AGRICULTURE & AGRIBUSINESS", "BUSINESS DEVELOPMENT"],
+        ["ENERGY & ENVIRONMENT", "FINANCING"],
+        ["PARTNERSHIPS & INSTITUTIONAL", "DIGITAL TRANSFORMATION"],
       ],
       servicesTitle: "OUR SERVICES",
       servicesSubtitle:
         "Professional solutions that support your business and create lasting value",
       services: [
-        "STRATEGIC GUIDANCE",
-        "QUALIFIED MATCHMAKING",
-        "SME STRUCTURING AND FINANCING",
-        "PURSUING OPPORTUNITIES",
-        "COMMUNICATION & POSITIONING",
+        {
+          title: "STRATEGIC ADVISORY",
+          description:
+            "Supporting companies and project leaders in their strategic thinking, growth decisions, and operational rollout.",
+        },
+        {
+          title: "INTERMEDIATION & QUALIFIED MATCHMAKING",
+          description:
+            "Identifying, connecting, and facilitating business relationships among companies, investors, institutions, and strategic partners.",
+        },
+        {
+          title: "STRUCTURING & FINANCING SOLUTIONS",
+          description:
+            "Assisting SMEs and project leaders in qualifying their needs, structuring their files, and securing tailored financing solutions.",
+        },
+        {
+          title: "SOURCING & OPPORTUNITY DEVELOPMENT",
+          description:
+            "Identifying, analyzing, and qualifying commercial, industrial, institutional, and investment opportunities in Africa.",
+        },
+        {
+          title: "COMMUNICATION & POSITIONING",
+          description:
+            "Advising organizations on brand image, strategic communication, and institutional and commercial positioning.",
+        },
       ],
       approachTitle: "Understand. Connect. Build.",
       approachIntro:
@@ -316,6 +393,25 @@ export const COPY: Record<Language, SiteCopy> = {
     },
     contact: {
       title: "CONTACT",
+      booking: {
+        title: "BOOK A CALL",
+        subtitle:
+          "Choose the format that fits your needs to speak directly with our Managing Partner.",
+        discovery: {
+          badge: "10 min · Discovery Call",
+          title: "Initial Exchange & Perspectives",
+          description:
+            "A quick introductory call to gather information, share your objectives, and explore collaboration opportunities.",
+          cta: "Book a 10-min call",
+        },
+        advisory: {
+          badge: "30 min · Paid Advisory Session",
+          title: "Focused Strategic Advisory",
+          description:
+            "A dedicated advisory call for projects seeking financing, companies structuring for launch, entering a new market, or scaling operations.",
+          cta: "Book a 30-min session",
+        },
+      },
       addressLabel: "Address",
       address: "06 BP 228 Abidjan 06",
       phoneLabel: "Phone",
@@ -334,7 +430,8 @@ export const COPY: Record<Language, SiteCopy> = {
         "We are committed to maintaining an inclusive workplace. Please email us to let us know if you require any accommodations.",
     },
     footer: {
-      tagline: "The Business Connection Company. Understand. Connect. Build.",
+      taglineLine1: "The Business Connection Company.",
+      taglineLine2: "Understand. Connect. Build.",
       rights: "All rights reserved.",
     },
   },
@@ -387,18 +484,33 @@ export const COPY: Record<Language, SiteCopy> = {
     expertise: {
       title: "我们的专业领域",
       columns: [
-        ["业务与发展", "农业与综合农业企业"],
-        ["人才与创意产业", "合作关系与中介对接"],
-        ["能源与数字技术", "房地产与资产", "机构合作"],
+        ["农业与农产加工", "商业发展"],
+        ["能源与环境", "融资解决方案"],
+        ["合作伙伴与机构事务", "数字化转型"],
       ],
       servicesTitle: "我们的服务",
       servicesSubtitle: "专业解决方案助推业务发展，持续创造价值",
       services: [
-        "战略建议",
-        "精准商业对接",
-        "中小企业架构与融资",
-        "寻找商业机会",
-        "沟通与品牌定位",
+        {
+          title: "战略咨询",
+          description: "协助企业及项目负责人开展战略规划、发展决策与落地部署。",
+        },
+        {
+          title: "商业中介与精准对接",
+          description: "识别、撮合并促成企业、投资者、机构与战略伙伴之间的商业合作关系。",
+        },
+        {
+          title: "项目架构与融资方案",
+          description: "协助中小企业与项目负责人明确需求、完善项目资料并对接适配的融资方案。",
+        },
+        {
+          title: "机遇发掘与业务拓展",
+          description: "在非洲市场识别、分析并评估商业、工业、机构及投资机遇。",
+        },
+        {
+          title: "传播与品牌定位",
+          description: "为组织提供形象顾问、战略传播以及机构与商业定位服务。",
+        },
       ],
       approachTitle: "理解 · 连接 · 共建",
       approachIntro: "我们的业务围绕三大互补支柱展开，致力于将合作意向转化为切实成果。",
@@ -431,6 +543,23 @@ export const COPY: Record<Language, SiteCopy> = {
     },
     contact: {
       title: "联系我们",
+      booking: {
+        title: "预约通话",
+        subtitle: "根据您的需求选择合适的通话形式，直接与我们的管理合伙人交流。",
+        discovery: {
+          badge: "10 分钟 · 初步交流",
+          title: "初步咨询与合作展望",
+          description: "简短沟通，了解我们的服务信息并共同探讨潜在合作方向。",
+          cta: "预约 10 分钟通话",
+        },
+        advisory: {
+          badge: "30 分钟 · 付费专项咨询",
+          title: "专项战略顾问通话",
+          description:
+            "针对项目融资需求、企业启动架构、开拓新市场或业务扩张等议题提供定向专业建议。",
+          cta: "预约 30 分钟咨询",
+        },
+      },
       addressLabel: "地址",
       address: "06 BP 228 阿比让 06",
       phoneLabel: "电话",
@@ -449,7 +578,8 @@ export const COPY: Record<Language, SiteCopy> = {
         "我们致力于营造包容的工作环境。如需任何便利支持，请通过电子邮件与我们联系。",
     },
     footer: {
-      tagline: "The Business Connection Company. 理解 · 连接 · 共建。",
+      taglineLine1: "The Business Connection Company.",
+      taglineLine2: "理解 · 连接 · 共建。",
       rights: "保留所有权利。",
     },
   },
@@ -503,18 +633,38 @@ export const COPY: Record<Language, SiteCopy> = {
     expertise: {
       title: "مجالات خبراتنا",
       columns: [
-        ["الأعمال والتطوير", "الزراعة والأنشطة الزراعية"],
-        ["المواهب والصناعات الإبداعية", "الشراكات والوساطة"],
-        ["الطاقة والتحول الرقمي", "العقارات والتراث", "الشؤون المؤسسية"],
+        ["الزراعة والصناعات الغذائية", "تطوير الأعمال"],
+        ["الطاقة والبيئة", "التمويل"],
+        ["الشراكات والشؤون المؤسسية", "التحول الرقمي"],
       ],
       servicesTitle: "خدماتنا",
       servicesSubtitle: "حلول احترافية لتعزيز أعمالك وخلق قيمة مضافة",
       services: [
-        "الاستشارات الاستراتيجية",
-        "التوفيق بين الشركاء المؤهلين",
-        "هيكلة وتمويل المؤسسات الصغيرة والمتوسطة",
-        "استكشاف الفرص",
-        "الاتصال والتموضع الاستراتيجي",
+        {
+          title: "الاستشارات الاستراتيجية",
+          description:
+            "مرافقة الشركات وأصحاب المشاريع في تفكيرهم الاستراتيجي وقرارات التطوير والتنفيذ.",
+        },
+        {
+          title: "الوساطة والربط المؤهل",
+          description:
+            "تحديد وتقريب وتيسير علاقات الأعمال بين الشركات والمستثمرين والمؤسسات والشركاء الاستراتيجيين.",
+        },
+        {
+          title: "الهيكلة وحلول التمويل",
+          description:
+            "مرافقة المؤسسات الصغيرة والمتوسطة وأصحاب المشاريع في تحديد احتياجاتهم وهيكلة ملفاتهم والبحث عن حلول تمويل مناسبة.",
+        },
+        {
+          title: "استكشاف وتطوير الفرص",
+          description:
+            "تحديد وتحليل وتأهيل الفرص التجارية والصناعية والمؤسسية والاستثمارية في أفريقيا.",
+        },
+        {
+          title: "الاتصال والتموضع الاستراتيجي",
+          description:
+            "تقديم الاستشارة في الصورة المؤسسية والاتصال الاستراتيجي والتموضع المؤسسي والتجاري للمنظمات.",
+        },
       ],
       approachTitle: "نفهم. نربط. نبني.",
       approachIntro:
@@ -557,6 +707,24 @@ export const COPY: Record<Language, SiteCopy> = {
     },
     contact: {
       title: "تواصل معنا",
+      booking: {
+        title: "احجز مكالمة",
+        subtitle: "اختر الصيغة المناسبة لاحتياجاتك للتحدث مباشرة مع الشريك الإداري.",
+        discovery: {
+          badge: "10 دقائق · مكالمة تعارف",
+          title: "تبادل أولي واستشراف الآفاق",
+          description:
+            "مكالمة سريعة للحصول على المعلومات ومناقشة احتياجاتكم واستكشاف فرص التعاون.",
+          cta: "احجز مكالمة (10 دقائق)",
+        },
+        advisory: {
+          badge: "30 دقيقة · استشارة مدفوعة",
+          title: "جلسة استشارية استراتيجية",
+          description:
+            "مكالمة مخصصة للاستشارة الفورية حول مشروع يبحث عن تمويل، أو شركة تستعد للهيكلة والانطلاق، أو دخول سوق جديد والتوسع.",
+          cta: "احجز جلسة (30 دقيقة)",
+        },
+      },
       addressLabel: "العنوان",
       address: "06 BP 228 أبيدجان 06",
       phoneLabel: "الهاتف",
@@ -575,7 +743,8 @@ export const COPY: Record<Language, SiteCopy> = {
         "نحن بيئة عمل شاملة للجميع. يُرجى التواصل معنا عبر البريد الإلكتروني لإبلاغنا بأي ترتيبات قد تحتاجون إليها.",
     },
     footer: {
-      tagline: "The Business Connection Company. نفهم. نربط. نبني.",
+      taglineLine1: "The Business Connection Company.",
+      taglineLine2: "نفهم. نربط. نبني.",
       rights: "جميع الحقوق محفوظة.",
     },
   },

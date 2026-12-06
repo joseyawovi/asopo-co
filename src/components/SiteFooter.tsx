@@ -17,7 +17,11 @@ export function SiteFooter() {
       />
       <div className="relative mx-auto flex max-w-6xl flex-col gap-8 px-5 py-12 sm:px-8 md:flex-row md:items-end md:justify-between">
         <div className="space-y-3">
-          <p className="max-w-md text-sm text-navy-foreground/80">{t.footer.tagline}</p>
+          <p className="max-w-md text-sm leading-relaxed text-navy-foreground/80">
+            {t.footer.taglineLine1}
+            <br />
+            {t.footer.taglineLine2}
+          </p>
           <nav className="flex flex-wrap gap-5 text-xs font-semibold tracking-wider uppercase text-navy-foreground/75">
             <Link to="/" className="hover:text-navy-foreground">
               {t.nav.home}

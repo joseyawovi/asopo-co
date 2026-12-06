@@ -78,15 +78,20 @@ function ExpertisePage() {
               <p className="text-base text-muted-foreground">{t.expertise.servicesSubtitle}</p>
             </div>
 
-            <ul className="space-y-5">
+            <ul className="space-y-4">
               {t.expertise.services.map((service) => (
-                <li key={service} className="flex items-center gap-4">
-                  <span className="flex size-11 shrink-0 items-center justify-center rounded-sm border-2 border-crimson text-crimson">
-                    <FileText className="size-5" aria-hidden="true" />
+                <li key={service.title} className="flex items-start gap-3.5">
+                  <span className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-sm border-2 border-crimson text-crimson">
+                    <FileText className="size-4" aria-hidden="true" />
                   </span>
-                  <span className="font-display text-sm font-bold tracking-wide text-navy uppercase sm:text-base">
-                    {service}
-                  </span>
+                  <div className="space-y-0.5">
+                    <h3 className="font-display text-xs font-bold tracking-wide text-navy uppercase sm:text-sm">
+                      {service.title}
+                    </h3>
+                    <p className="text-xs leading-relaxed text-muted-foreground">
+                      {service.description}
+                    </p>
+                  </div>
                 </li>
               ))}
             </ul>
@@ -101,7 +106,7 @@ function ExpertisePage() {
             <h2 className="text-3xl font-extrabold tracking-tight text-navy sm:text-4xl">
               {t.expertise.approachTitle}
             </h2>
-            <p className="text-base leading-relaxed text-muted-foreground">
+            <p className="font-display text-xs leading-relaxed text-muted-foreground">
               {t.expertise.approachIntro}
             </p>
           </div>
@@ -116,42 +121,26 @@ function ExpertisePage() {
                   {pillar.number}
                 </span>
                 <h3 className="text-lg font-bold text-navy">{pillar.title}</h3>
-                <p className="text-sm leading-relaxed text-muted-foreground">
+                <p className="font-display text-xs leading-relaxed text-muted-foreground">
                   {pillar.description}
                 </p>
               </div>
             ))}
           </div>
 
-          <div className="mt-14 grid gap-10 border-t border-border pt-12 lg:grid-cols-12">
-            <div className="space-y-3 lg:col-span-5">
+          <div className="mt-14 flex flex-col justify-between gap-6 border-t border-border pt-12 sm:flex-row sm:items-center">
+            <div className="max-w-2xl space-y-3">
               <h3 className="text-xl font-extrabold text-navy">{t.expertise.corridorTitle}</h3>
               <p className="text-sm leading-relaxed text-muted-foreground">
                 {t.expertise.corridorBody}
               </p>
-              <div className="pt-3">
-                <Link
-                  to="/contact"
-                  className="inline-flex items-center justify-center bg-crimson px-6 py-3 text-xs font-bold tracking-[0.14em] text-crimson-foreground uppercase transition-opacity hover:opacity-90"
-                >
-                  {t.crucial.cta}
-                </Link>
-              </div>
             </div>
-
-            <div className="space-y-4 lg:col-span-7">
-              <h3 className="text-xl font-extrabold text-navy">{t.expertise.valuesTitle}</h3>
-              <div className="grid gap-5 sm:grid-cols-3">
-                {t.expertise.values.map((val) => (
-                  <div key={val.title} className="space-y-1.5">
-                    <h4 className="text-sm font-bold text-crimson uppercase">{val.title}</h4>
-                    <p className="text-sm leading-relaxed text-muted-foreground">
-                      {val.description}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
+            <Link
+              to="/contact"
+              className="inline-flex shrink-0 items-center justify-center bg-crimson px-6 py-3 text-xs font-bold tracking-[0.14em] text-crimson-foreground uppercase transition-opacity hover:opacity-90"
+            >
+              {t.crucial.cta}
+            </Link>
           </div>
         </div>
       </section>

@@ -120,32 +120,6 @@ function Index() {
           </div>
         </div>
       </section>
-
-      {/* Client Testimonials */}
-      <section className="bg-navy py-20 text-navy-foreground sm:py-24">
-        <div className="mx-auto max-w-6xl px-5 sm:px-8">
-          <div className="text-center">
-            <h2 className="text-3xl font-extrabold tracking-tight uppercase sm:text-4xl">
-              {t.testimonials.title}
-            </h2>
-            <p className="mt-3 text-base text-navy-foreground/80">{t.testimonials.subtitle}</p>
-          </div>
-
-          <div className="mt-12 grid gap-6 md:grid-cols-3">
-            {t.testimonials.items.map((item) => (
-              <blockquote
-                key={item.author}
-                className="flex flex-col justify-between border border-crimson p-7"
-              >
-                <p className="text-sm leading-relaxed text-navy-foreground/90">{item.quote}</p>
-                <footer className="mt-6 text-sm font-bold italic text-navy-foreground">
-                  — {item.author}
-                </footer>
-              </blockquote>
-            ))}
-          </div>
-        </div>
-      </section>
     </div>
   );
 }
